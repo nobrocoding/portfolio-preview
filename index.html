@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Manveer Kalra — 13-year-old student and independent developer from Nagpur, India building offline-first Android apps and AI agent skills." />
+  <meta name="author" content="Manveer Kalra" />
+  <meta name="theme-color" content="#1d4ed8" />
+  <title>Manveer Kalra — Android &amp; AI Tooling Developer</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%230f172a'/><text x='32' y='42' text-anchor='middle' font-family='Segoe UI, sans-serif' font-weight='800' font-size='26' fill='white'>MK</text></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll progress indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Background subtle heatmap dot grid -->
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Floating frosted glass pill navbar -->
+  <header class="nav-shell">
+    <nav class="navbar" aria-label="Primary Navigation">
+      <a class="brand" href="#top" aria-label="Manveer Kalra Home">
+        <span class="brand-badge">MK</span>
+        <span class="brand-text">Manveer</span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Switch Light / Dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+        <a class="icon-btn" href="https://github.com/nobrocoding" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="github.com/nobrocoding">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
+          </svg>
+        </a>
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </nav>
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>13 y/o Student &amp; Builder · Nagpur, India</span>
+        </div>
+
+        <h1 class="hero-title">
+          Building <span class="gradient-text">offline-first</span> apps &amp; practical AI tools.
+        </h1>
+
+        <p class="hero-sub">
+          Hi, I'm <strong>Manveer Kalra</strong> (<code>@nobrocoding</code>). Alongside my school studies, I design and ship native Android apps in Kotlin &amp; Jetpack Compose, plus reusable AI agent skills for studying and developer workflows.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <span>Explore Projects</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7"></path>
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+        </div>
+
+        <div class="hero-tags" aria-label="Core Principles">
+          <span>Kotlin &amp; Compose</span>
+          <span>No Ads · No Trackers</span>
+          <span>MIT / Apache-2.0</span>
+        </div>
+      </div>
+
+      <!-- Signature interactive HabitGrid-inspired card -->
+      <div class="hero-visual">
+        <div class="glass-panel heatmap-card">
+          <div class="heatmap-header">
+            <div class="heatmap-title-wrap">
+              <div class="mini-app-icon" aria-hidden="true">
+                <span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <div>
+                <div class="heatmap-title">Builder Activity</div>
+                <div class="heatmap-meta">github.com/nobrocoding · Since May 2025</div>
+              </div>
+            </div>
+            <span class="pill-chip">Shipping</span>
+          </div>
+
+          <div class="heatmap-grid" id="heatmapGrid" aria-label="Interactive activity grid preview"></div>
+
+          <div class="heatmap-legend">
+            <span id="heatmapHint" class="heatmap-hint">Hover tiles to explore focus areas</span>
+            <div class="legend-scale" aria-hidden="true">
+              <span>Less</span>
+              <i class="lvl-0"></i>
+              <i class="lvl-1"></i>
+              <i class="lvl-2"></i>
+              <i class="lvl-3"></i>
+              <i class="lvl-4"></i>
+              <span>More</span>
+            </div>
+          </div>
+
+          <div class="heatmap-footer">
+            <div>
+              <strong>26</strong>
+              <span>APK Releases</span>
+            </div>
+            <div>
+              <strong>110</strong>
+              <span>Downloads</span>
+            </div>
+            <div>
+              <strong>7</strong>
+              <span>Open-Source</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Metrics strip -->
+    <section class="container stats-strip reveal" aria-label="Developer Highlights">
+      <div class="stat-card">
+        <span class="stat-num" data-count="7">7</span>
+        <span class="stat-label">Open-Source Projects</span>
+        <span class="stat-sub">Android apps &amp; AI skills</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" data-count="26">26</span>
+        <span class="stat-label">Shipped APK Releases</span>
+        <span class="stat-sub">Signed GitHub builds</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" data-count="110">110</span>
+        <span class="stat-label">Release Downloads</span>
+        <span class="stat-sub">Across CardVault, CompassX &amp; HabitGrid</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">100%</span>
+        <span class="stat-label">Offline-First Core</span>
+        <span class="stat-sub">Zero forced accounts or ads</span>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="container section">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Selected Work</span>
+          <h2>Projects I've built &amp; shipped</h2>
+        </div>
+        <div class="filter-tabs" role="tablist" aria-label="Filter projects">
+          <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All <span>9</span></button>
+          <button class="filter-btn" type="button" data-filter="android" role="tab" aria-selected="false">Android <span>4</span></button>
+          <button class="filter-btn" type="button" data-filter="skills" role="tab" aria-selected="false">AI Skills <span>3</span></button>
+          <button class="filter-btn" type="button" data-filter="private" role="tab" aria-selected="false">Private <span>2</span></button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Populated dynamically from app.js -->
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="container section">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Toolkit</span>
+          <h2>Technologies &amp; craft</h2>
+        </div>
+        <p class="section-desc">Focused on modern native Android architecture, local-first security, clean web interfaces, and AI-powered automation.</p>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <div class="skill-icon blue" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="6" y="2" width="12" height="20" rx="3"></rect>
+              <path d="M11 18h2"></path>
+            </svg>
+          </div>
+          <h3>Android &amp; Mobile</h3>
+          <p>Native apps with expressive Material 3 UI, custom Canvas animations, hardware sensors, and deep OS integration.</p>
+          <div class="tag-cloud">
+            <span>Kotlin</span>
+            <span>Jetpack Compose</span>
+            <span>Material 3</span>
+            <span>Room DB &amp; KSP</span>
+            <span>DataStore</span>
+            <span>CameraX &amp; Camera2</span>
+            <span>OpenGL ES</span>
+            <span>Widgets &amp; TileService</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal" style="--delay: 70ms;">
+          <div class="skill-icon indigo" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Z"></path>
+              <path d="m9 12 2 2 4-4"></path>
+            </svg>
+          </div>
+          <h3>Security &amp; Offline-First</h3>
+          <p>Privacy-by-default engineering where sensitive user data never leaves the device without explicit export.</p>
+          <div class="tag-cloud">
+            <span>Android Keystore</span>
+            <span>AES-256</span>
+            <span>BiometricPrompt</span>
+            <span>Auto-Clearing Clipboard</span>
+            <span>FLAG_SECURE</span>
+            <span>SAF JSON Backup</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal" style="--delay: 140ms;">
+          <div class="skill-icon emerald" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3l2.2 5.4L20 10l-4.5 3.8L16.9 20 12 16.9 7.1 20l1.4-6.2L4 10l5.8-1.6L12 3Z"></path>
+            </svg>
+          </div>
+          <h3>AI Tooling &amp; Pipelines</h3>
+          <p>Single-file reusable skills and automated Python/Node pipelines turning PDFs into print-ready study docs.</p>
+          <div class="tag-cloud">
+            <span>SKILL.md</span>
+            <span>Gemini API</span>
+            <span>Node.js (docx)</span>
+            <span>Python</span>
+            <span>Pillow &amp; NumPy</span>
+            <span>Matplotlib</span>
+            <span>Poppler &amp; LibreOffice</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal" style="--delay: 210ms;">
+          <div class="skill-icon amber" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+          </div>
+          <h3>Web &amp; Full-Stack</h3>
+          <p>Modern responsive interfaces, data visualization dashboards, and clean release workflows on GitHub.</p>
+          <div class="tag-cloud">
+            <span>TypeScript</span>
+            <span>React 19</span>
+            <span>Vite</span>
+            <span>Tailwind CSS v4</span>
+            <span>Express</span>
+            <span>Recharts</span>
+            <span>Git &amp; Releases</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- About & Principles -->
+    <section id="about" class="container section">
+      <div class="about-layout">
+        <div class="about-story reveal">
+          <span class="eyebrow">About Me</span>
+          <h2>Just a kid in Nagpur who loves building real things.</h2>
+          <p>
+            I'm 13 and currently focused on my school studies in Nagpur, Maharashtra, India. Outside of class, I spend my time learning software engineering by shipping complete products — from designing icons and haptics to writing Room schemas, encryption layers, and README documentation.
+          </p>
+          <p>
+            I care a lot about software feeling respectful: fast on real phones, completely usable offline, free of dark patterns or forced logins, and thoughtfully crafted down to the micro-interactions.
+          </p>
+
+          <div class="mini-facts">
+            <div>
+              <span class="fact-label">Base</span>
+              <span class="fact-value">Nagpur, Maharashtra, India</span>
+            </div>
+            <div>
+              <span class="fact-label">Currently</span>
+              <span class="fact-value">Full-Time School Student</span>
+            </div>
+            <div>
+              <span class="fact-label">License</span>
+              <span class="fact-value">Dual MIT / Apache-2.0</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="principles-stack reveal" style="--delay: 100ms;">
+          <div class="principle-card">
+            <span class="principle-index">01</span>
+            <div>
+              <h3>Offline-First &amp; Private</h3>
+              <p>Everything stays on the user's device by default with hardware AES-256 encryption, biometric gates, and zero trackers.</p>
+            </div>
+          </div>
+          <div class="principle-card">
+            <span class="principle-index">02</span>
+            <div>
+              <h3>Tactile Craft &amp; Polish</h3>
+              <p>Ringer-aware haptics, smooth Compose motion, frosted liquid-glass surfaces, and High Contrast accessibility themes.</p>
+            </div>
+          </div>
+          <div class="principle-card">
+            <span class="principle-index">03</span>
+            <div>
+              <h3>Practical Problem Solving</h3>
+              <p>Every project starts from a real need — building better habits, protecting cards, or automating school revision papers.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="container section">
+      <div class="contact-card reveal">
+        <div class="contact-copy">
+          <span class="eyebrow light">Say Hello</span>
+          <h2>Want to talk Android, AI skills, or open-source?</h2>
+          <p>I'm always happy to hear feedback on my apps, collaborate on open-source ideas, or answer questions about how anything is built.</p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:mkalra761@gmail.com" class="btn btn-light">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            <span>mkalra761@gmail.com</span>
+          </a>
+          <button type="button" class="btn btn-outline-light" id="copyEmailBtn">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span id="copyEmailLabel">Copy Email</span>
+          </button>
+          <a href="https://github.com/nobrocoding" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">
+            <span>GitHub Profile ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <div>© 2027 <strong>Manveer Kalra</strong> · Built in Nagpur, India</div>
+    <div class="footer-links">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a href="https://github.com/nobrocoding" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M18 6 6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
